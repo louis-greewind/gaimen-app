@@ -1521,9 +1521,9 @@
    "id": "Pada rambu \"perlahan\", turunkan kecepatan hingga dapat langsung berhenti."
   },
   "explanation": {
-   "ja": "徐行とは、すぐ停止できる速度で、一般に時速10km以下とされます。",
-   "en": "Slow means able to stop immediately, generally about 10 km/h or less.",
-   "id": "Perlahan berarti dapat berhenti seketika, umumnya sekitar 10 km/jam atau kurang."
+   "ja": "徐行とは、すぐに停止できる速度で進むことです。",
+   "en": "Slow (jokō) means a speed at which you can stop immediately.",
+   "id": "Jokō berarti kecepatan yang memungkinkan Anda berhenti seketika."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -1548,9 +1548,9 @@
    "id": "\"Jokō\" berarti mengemudi setengah dari batas kecepatan."
   },
   "explanation": {
-   "ja": "徐行はすぐ停止できる速度(目安は10km/h以下)です。",
-   "en": "Jokō is a speed at which you can stop immediately (about 10 km/h or less).",
-   "id": "Jokō adalah kecepatan yang memungkinkan berhenti seketika (sekitar 10 km/jam atau kurang)."
+   "ja": "徐行とは、すぐに停止できる速度で進むことです。",
+   "en": "Slow (jokō) means a speed at which you can stop immediately.",
+   "id": "Jokō berarti kecepatan yang memungkinkan Anda berhenti seketika."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -1624,14 +1624,14 @@
   "topic": "signs",
   "answer": true,
   "text": {
-   "ja": "路面の白い斜線(ゼブラ)の導流帯には、やむを得ない場合を除き入らない。",
-   "en": "Do not enter the diagonally striped white zebra zone on the road unless unavoidable.",
-   "id": "Jangan masuk zona belang-belang putih (zebra) di jalan kecuali terpaksa."
+   "ja": "路面の白い斜線の導流帯には、車は入ってはならない。",
+   "en": "Vehicles must not enter a white diagonally striped channeling zone on the road.",
+   "id": "Kendaraan tidak boleh masuk ke zona pengarah arus bergaris putih diagonal di jalan."
   },
   "explanation": {
-   "ja": "白いゼブラの導流帯は、車の流れを整えるための場所です。やむを得ない場合を除き入りません。",
-   "en": "White zebra channeling zones guide traffic flow; do not enter unless unavoidable.",
-   "id": "Zona pengarah bergaris zebra putih mengatur arus lalu lintas; jangan masuk kecuali terpaksa."
+   "ja": "白いゼブラの導流帯は、車の流れを整えるための標示で、進入できません。",
+   "en": "The white zebra channeling zone organises traffic flow and may not be entered.",
+   "id": "Zona pengarah bergaris zebra putih mengatur arus lalu lintas dan tidak boleh dimasuki."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -1702,9 +1702,9 @@
   "topic": "signs",
   "answer": true,
   "text": {
-   "ja": "路線バス等優先通行帯(バス専用の標示)では、規制時間中、一般の車は原則通行できない。",
+   "ja": "路線バス専用通行帯では、規制時間中、一般の車は原則として通行できない。",
    "en": "In a lane reserved for route buses, ordinary cars generally may not drive there during regulated hours.",
-   "id": "Di lajur prioritas bus rute, mobil biasa umumnya tidak boleh lewat selama jam yang diatur."
+   "id": "Di lajur khusus bus rute, mobil biasa umumnya tidak boleh lewat selama jam yang diatur."
   },
   "explanation": {
    "ja": "バス優先・専用の通行帯は、規制時間中は一般の車は原則通れません。",
@@ -4398,9 +4398,9 @@
   "topic": "right-of-way",
   "answer": true,
   "text": {
-   "ja": "交差点で右折や左折するとき、直進車や歩行者の通行を妨げてはならない。",
-   "en": "When turning at an intersection, you must not obstruct straight-moving vehicles or pedestrians.",
-   "id": "Saat berbelok di persimpangan, jangan menghalangi kendaraan lurus atau pejalan kaki."
+   "ja": "交差点で右折するとき、直進車や歩行者の通行を妨げてはならない。",
+   "en": "When turning right at an intersection, you must not obstruct straight-moving vehicles or pedestrians.",
+   "id": "Saat belok kanan di persimpangan, jangan menghalangi kendaraan lurus atau pejalan kaki."
   },
   "explanation": {
    "ja": "曲がる車は、直進車と歩行者に注意し、進行を妨げません。",
@@ -5577,14 +5577,14 @@
   "topic": "speed",
   "answer": true,
   "text": {
-   "ja": "二輪車(125cc以下)で一般道の標識がない場合の法定最高速度は、普通自動車と同じく時速60kmである。",
-   "en": "For a motorcycle of 125cc or less on an ordinary road with no sign, the default limit is 60 km/h, same as cars.",
-   "id": "Untuk motor 125cc ke bawah di jalan biasa tanpa rambu, batas umum 60 km/jam sama seperti mobil."
+   "ja": "二輪車(原付を除く)で一般道の標識がない場合の最高速度は、普通自動車と同じく時速60kmである。",
+   "en": "For a motorcycle (not a moped) on an ordinary road with no sign, the default limit is 60 km/h, same as cars.",
+   "id": "Untuk sepeda motor (bukan moped) di jalan biasa tanpa rambu, batas umum 60 km/jam seperti mobil."
   },
   "explanation": {
-   "ja": "原付(50cc以下)は30km/hですが、原付二種(125cc以下)は60km/hです。",
-   "en": "Mopeds (≤50cc) are 30 km/h, but small motorcycles (≤125cc) are 60 km/h.",
-   "id": "Moped (≤50cc) 30 km/jam, tetapi motor kecil (≤125cc) 60 km/jam."
+   "ja": "原付は30km/hですが、標識がない一般道の二輪車は60km/hです。",
+   "en": "Mopeds are 30 km/h; other motorcycles default to 60 km/h.",
+   "id": "Moped 30 km/jam; sepeda motor lain 60 km/jam."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -7253,14 +7253,14 @@
   "topic": "alcohol",
   "answer": true,
   "text": {
-   "ja": "運転する人に酒を勧めたり、飲酒した人の車に同乗したりすることも処罰の対象になる。",
-   "en": "Offering alcohol to a driver, or riding in a car with a drunk driver, can also be punished.",
-   "id": "Menawarkan alkohol kepada pengemudi, atau menumpang mobil pengemudi mabuk, juga dapat dihukum."
+   "ja": "運転する人に酒を勧めてはならない。",
+   "en": "You must not offer alcohol to a person who is going to drive.",
+   "id": "Dilarang menawarkan alkohol kepada orang yang akan mengemudi."
   },
   "explanation": {
-   "ja": "酒類の提供や同乗者も罰則の対象です。",
-   "en": "Providers of alcohol and passengers can face penalties.",
-   "id": "Penyedia alkohol dan penumpang dapat dikenai sanksi."
+   "ja": "運転することがわかっている人に酒を勧めるのは禁止されています。",
+   "en": "Offering alcohol to someone who will drive is prohibited.",
+   "id": "Menawarkan alkohol kepada orang yang akan mengemudi dilarang."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -7299,54 +7299,6 @@
   "legacyId": "q095"
  },
  {
-  "id": "Q0288",
-  "topic": "alcohol",
-  "answer": true,
-  "text": {
-   "ja": "呼気1リットル中のアルコール濃度が0.15mg以上のとき、酒気帯び運転となる。",
-   "en": "Having 0.15 mg/L or more alcohol in the breath counts as drunk driving (shuki-obi).",
-   "id": "Kadar alkohol napas 0,15 mg/L atau lebih dianggap mengemudi dalam pengaruh alkohol (shuki-obi)."
-  },
-  "explanation": {
-   "ja": "呼気1リットル中0.15mg以上のアルコールで酒気帯び運転になります。",
-   "en": "0.15 mg or more of alcohol per liter of breath counts as drunk driving.",
-   "id": "Alkohol 0,15 mg atau lebih per liter napas dianggap mengemudi di bawah pengaruh alkohol."
-  },
-  "sourceIds": [
-   "s9"
-  ],
-  "translation": {
-   "en": "machine",
-   "id": "machine"
-  },
-  "difficulty": 3,
-  "legacyId": "q096"
- },
- {
-  "id": "Q0289",
-  "topic": "alcohol",
-  "answer": false,
-  "text": {
-   "ja": "自転車なら、飲酒していても罰則はない。",
-   "en": "There is no penalty for riding a bicycle after drinking.",
-   "id": "Tidak ada sanksi untuk bersepeda setelah minum alkohol."
-  },
-  "explanation": {
-   "ja": "自転車の飲酒運転も禁止され、罰則があります。",
-   "en": "Drunk bicycle riding is also prohibited and punishable.",
-   "id": "Bersepeda saat mabuk juga dilarang dan dapat dihukum."
-  },
-  "sourceIds": [
-   "s9"
-  ],
-  "translation": {
-   "en": "machine",
-   "id": "machine"
-  },
-  "difficulty": 2,
-  "legacyId": "q097"
- },
- {
   "id": "Q0290",
   "topic": "alcohol",
   "answer": true,
@@ -7378,7 +7330,7 @@
   "topic": "alcohol",
   "answer": false,
   "text": {
-   "ja": "運転代行を使わなくても、翌朝まで時間があれば、飲酒後の運転は問題ない。",
+   "ja": "一晩寝れば、飲酒した翌朝の運転はいつでも安全である。",
    "en": "Driving the morning after drinking is always safe if you slept.",
    "id": "Mengemudi pagi hari setelah minum selalu aman jika sudah tidur."
   },
@@ -7424,30 +7376,6 @@
   "difficulty": 2,
   "legacyId": "q200",
   "page": 68
- },
- {
-  "id": "Q0293",
-  "topic": "alcohol",
-  "answer": false,
-  "text": {
-   "ja": "酒気帯び運転の基準は、呼気1リットル中のアルコール濃度が0.5mgである。",
-   "en": "Drunk driving is defined as 0.5 mg/L of alcohol in the breath.",
-   "id": "Mengemudi mabuk didefinisikan sebagai 0,5 mg/L alkohol dalam napas."
-  },
-  "explanation": {
-   "ja": "酒気帯び運転の基準は呼気1リットル中0.15mgです。0.5mgではありません。",
-   "en": "The limit is 0.15 mg per liter of breath, not 0.5 mg.",
-   "id": "Batasnya 0,15 mg per liter napas, bukan 0,5 mg."
-  },
-  "sourceIds": [
-   "s9"
-  ],
-  "translation": {
-   "en": "machine",
-   "id": "machine"
-  },
-  "difficulty": 3,
-  "legacyId": "q201"
  },
  {
   "id": "Q0294",
@@ -7834,14 +7762,14 @@
   "topic": "crossings",
   "answer": true,
   "text": {
-   "ja": "踏切内でエンジンが止まったときは、すぐに車を移動するか、できなければ非常ボタンを押し、人を避難させる。",
-   "en": "If your car stalls on a crossing, move it at once; if impossible, press the emergency button and get everyone out.",
-   "id": "Jika mobil mogok di perlintasan, segera pindahkan; jika tidak bisa, tekan tombol darurat dan keluarkan semua orang."
+   "ja": "踏切内でエンジンが止まったときは、まず非常ボタンや発炎筒で列車に知らせ、車を踏切の外へ移動させるようにする。",
+   "en": "If your car stalls on a railroad crossing, first alert the train with the emergency button or a flare, and try to move the car out of the crossing.",
+   "id": "Jika mobil mogok di perlintasan kereta, pertama beri tahu kereta dengan tombol darurat atau suar, lalu usahakan memindahkan mobil keluar dari perlintasan."
   },
   "explanation": {
-   "ja": "列車が来る前に非常ボタンや発炎筒で知らせ、避難します。",
-   "en": "Alert trains with the button/flare and evacuate.",
-   "id": "Beri tanda ke kereta dengan tombol/suar dan evakuasi."
+   "ja": "列車が来る前に、非常ボタンや発炎筒で知らせたうえで、車を移動させます。",
+   "en": "Warn the train first with the button or flare, then move the car.",
+   "id": "Beri tahu kereta lebih dulu dengan tombol atau suar, lalu pindahkan mobil."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -9913,31 +9841,6 @@
   "legacyId": "B007"
  },
  {
-  "id": "Q0391",
-  "topic": "pedestrians",
-  "answer": true,
-  "text": {
-   "ja": "歩行者は、道路の右側を歩くのが原則である。",
-   "en": "Pedestrians should in principle walk on the right side of the road.",
-   "id": "Pejalan kaki pada prinsipnya berjalan di sisi kanan jalan."
-  },
-  "explanation": {
-   "ja": "歩道のない道路では、歩行者は右側端を歩きます(車は左側通行のため対向する)。",
-   "en": "On roads without sidewalks, pedestrians walk on the right edge, facing oncoming traffic.",
-   "id": "Di jalan tanpa trotoar, pejalan kaki di tepi kanan, menghadap lalu lintas."
-  },
-  "sourceIds": [
-   "s7",
-   "s8"
-  ],
-  "translation": {
-   "en": "machine",
-   "id": "machine"
-  },
-  "difficulty": 1,
-  "legacyId": "q124"
- },
- {
   "id": "Q0392",
   "topic": "pedestrians",
   "answer": false,
@@ -10093,31 +9996,6 @@
   "difficulty": 1,
   "legacyId": "q131",
   "page": 48
- },
- {
-  "id": "Q0398",
-  "topic": "pedestrians",
-  "answer": false,
-  "text": {
-   "ja": "歩行者は、道路の左側を歩くのが原則である。",
-   "en": "Pedestrians should walk on the left side of the road in principle.",
-   "id": "Pejalan kaki pada prinsipnya berjalan di sisi kiri jalan."
-  },
-  "explanation": {
-   "ja": "歩道のない道路では右側を歩きます(対向車が見えるため)。",
-   "en": "On roads without sidewalks, pedestrians keep to the right.",
-   "id": "Di jalan tanpa trotoar, pejalan kaki di sisi kanan."
-  },
-  "sourceIds": [
-   "s7",
-   "s8"
-  ],
-  "translation": {
-   "en": "machine",
-   "id": "machine"
-  },
-  "difficulty": 1,
-  "legacyId": "q195"
  },
  {
   "id": "Q0399",
@@ -10849,14 +10727,14 @@
   "topic": "accident",
   "answer": true,
   "text": {
-   "ja": "負傷者がいる事故では、むやみに頭部を動かさず、必要に応じ119番に通報する。",
-   "en": "In an accident with injuries, avoid moving the head unnecessarily and call 119 if needed.",
-   "id": "Pada kecelakaan dengan korban, jangan menggerakkan kepala tanpa perlu dan hubungi 119 jika diperlukan."
+   "ja": "負傷者がいる事故では、むやみに頭部を動かさず、必要に応じて救急車を呼ぶ。",
+   "en": "In an accident with injuries, avoid moving the head unnecessarily and call an ambulance if needed.",
+   "id": "Pada kecelakaan dengan korban, jangan menggerakkan kepala tanpa perlu dan panggil ambulans jika diperlukan."
   },
   "explanation": {
-   "ja": "119番は救急・消防の電話番号です。警察は110番です。",
-   "en": "119 is for ambulance/fire; 110 is for police.",
-   "id": "119 untuk ambulans/pemadam; 110 untuk polisi."
+   "ja": "頭部のけがは動かすと悪化するおそれがあるため、むやみに動かしません。",
+   "en": "Moving an injured head can make it worse, so keep it still.",
+   "id": "Menggerakkan kepala yang cedera dapat memperburuk, jadi biarkan tetap."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -10902,14 +10780,14 @@
   "topic": "accident",
   "answer": true,
   "text": {
-   "ja": "110番は警察、119番は救急・消防の電話番号である。",
-   "en": "110 is the number for police; 119 is for ambulance and fire.",
-   "id": "110 adalah nomor polisi; 119 untuk ambulans dan pemadam."
+   "ja": "警察への緊急通報の電話番号は110番である。",
+   "en": "The emergency telephone number for the police is 110.",
+   "id": "Nomor telepon darurat untuk polisi adalah 110."
   },
   "explanation": {
-   "ja": "警察への通報は110番、救急・消防は119番です。",
-   "en": "Police is 110; ambulance and fire is 119.",
-   "id": "Polisi 110; ambulans dan pemadam kebakaran 119."
+   "ja": "警察への通報は110番です。",
+   "en": "Call 110 for the police.",
+   "id": "Hubungi 110 untuk polisi."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -10922,30 +10800,6 @@
   "difficulty": 1,
   "legacyId": "q137",
   "page": 63
- },
- {
-  "id": "Q0431",
-  "topic": "accident",
-  "answer": true,
-  "text": {
-   "ja": "事故を起こしたときは、相手の連絡先や車両ナンバーなどを確認し合うことが望ましい。",
-   "en": "After an accident, exchange contact details and vehicle numbers with the other party.",
-   "id": "Setelah kecelakaan, sebaiknya bertukar kontak dan nomor kendaraan dengan pihak lain."
-  },
-  "explanation": {
-   "ja": "事故のときは、相手の連絡先や車のナンバーなどを確認しておくことが望ましいです。",
-   "en": "After an accident, it is advisable to exchange contact details and plate numbers.",
-   "id": "Setelah kecelakaan, sebaiknya saling mencatat kontak dan nomor plat."
-  },
-  "sourceIds": [
-   "s8"
-  ],
-  "translation": {
-   "en": "machine",
-   "id": "machine"
-  },
-  "difficulty": 1,
-  "legacyId": "q138"
  },
  {
   "id": "Q0432",
@@ -10972,30 +10826,6 @@
   "difficulty": 2,
   "legacyId": "q139",
   "page": 63
- },
- {
-  "id": "Q0433",
-  "topic": "accident",
-  "answer": true,
-  "text": {
-   "ja": "交通事故では、運転者は民事責任、行政責任、刑事責任を問われることがある。",
-   "en": "Drivers can face civil, administrative and criminal liability for accidents.",
-   "id": "Pengemudi dapat dikenai tanggung jawab perdata, administratif, dan pidana atas kecelakaan."
-  },
-  "explanation": {
-   "ja": "違反点数制度による免許の停止・取消しも含まれます。",
-   "en": "This includes license suspension or revocation through the demerit system.",
-   "id": "Termasuk penangguhan atau pencabutan SIM lewat sistem poin."
-  },
-  "sourceIds": [
-   "s8"
-  ],
-  "translation": {
-   "en": "machine",
-   "id": "machine"
-  },
-  "difficulty": 2,
-  "legacyId": "q140"
  },
  {
   "id": "Q0434",
@@ -12009,14 +11839,14 @@
   "topic": "motorcycle",
   "answer": true,
   "text": {
-   "ja": "二輪車は四輪車に比べ、相手から見えにくいので、昼間でも目立つ服装や点灯が有効である。",
-   "en": "Motorcycles are harder to see than cars; bright clothing and headlights help even in daytime.",
-   "id": "Motor lebih sulit terlihat daripada mobil; pakaian mencolok dan lampu menyala membantu bahkan di siang hari."
+   "ja": "二輪車は四輪車に比べて相手から見落とされやすいので、目立つ服装が有効である。",
+   "en": "Motorcycles are easier to overlook than cars, so conspicuous clothing helps.",
+   "id": "Motor lebih mudah terlewat dari pandangan daripada mobil, jadi pakaian yang mencolok membantu."
   },
   "explanation": {
-   "ja": "二輪車は小さく見えにくいので、昼間でも目立つ服装や点灯が有効です。",
-   "en": "Two-wheelers are hard to see, so bright clothing and lights help even in daytime.",
-   "id": "Sepeda motor kecil dan sulit terlihat, jadi pakaian mencolok dan lampu menyala membantu walau siang."
+   "ja": "二輪車は小さく見落とされやすいので、目立つ服装を心がけます。",
+   "en": "Two-wheelers are easy to overlook, so wear conspicuous clothing.",
+   "id": "Sepeda motor mudah terlewat dari pandangan, jadi kenakan pakaian mencolok."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -12165,14 +11995,14 @@
   "topic": "motorcycle",
   "answer": true,
   "text": {
-   "ja": "原動機付自転車は、交差点で右折する場合、二段階右折をしなければならない。",
-   "en": "A moped must make a two-stage right turn at intersections.",
-   "id": "Moped harus melakukan belok kanan dua tahap di persimpangan."
+   "ja": "信号機のある交差点で、車線が3以上ある場合や標識で指定されている場合、原動機付自転車は二段階右折をしなければならない。",
+   "en": "A moped must make a two-stage right turn at a signalised intersection where the road has three or more lanes or a sign designates it.",
+   "id": "Moped harus belok kanan dua tahap di persimpangan berlampu yang jalannya memiliki tiga lajur atau lebih, atau jika ada rambu yang menetapkannya."
   },
   "explanation": {
-   "ja": "原付は、交差点では二段階右折をします。",
-   "en": "Mopeds make a two-step right turn at intersections.",
-   "id": "原付 melakukan belok kanan dua tahap di persimpangan."
+   "ja": "原付は、信号があり3車線以上の交差点や標識で指定された交差点では二段階右折です。",
+   "en": "Mopeds use the two-stage turn at signalised intersections with 3+ lanes or where signed.",
+   "id": "Moped menggunakan belok dua tahap di persimpangan berlampu dengan 3+ lajur atau yang dirambui."
   },
   "sourceIds": [
    "jaf-rotr",
@@ -13714,16 +13544,16 @@
  {
   "id": "Q0542",
   "topic": "general",
-  "answer": false,
+  "answer": true,
   "text": {
-   "ja": "昼間は、視界が200メートルより悪くなっても、一般道では灯火をつけなくてよい。",
-   "en": "On ordinary roads in daytime, you need not turn on lights even when visibility drops below 200 m.",
-   "id": "Di jalan biasa pada siang hari, Anda tidak perlu menyalakan lampu meski jarak pandang di bawah 200 m."
+   "ja": "トンネル内や濃霧などで見通しが50メートル以下になるときは、昼間でも灯火をつけなければならない。",
+   "en": "Even in daytime, you must turn on your lights in a tunnel, in dense fog, or whenever visibility falls below 50 m.",
+   "id": "Meski siang hari, Anda harus menyalakan lampu di terowongan, kabut tebal, atau saat jarak pandang di bawah 50 m."
   },
   "explanation": {
-   "ja": "一般道では視界50メートル以下で点灯します（高速道路は200メートル）。",
-   "en": "On ordinary roads, lights are needed below 50 m; 200 m applies to expressways.",
-   "id": "Di jalan biasa lampu wajib di bawah 50 m; 200 m berlaku untuk jalan tol."
+   "ja": "見通しが悪いときは、昼間でも点灯して自分の存在を知らせます。",
+   "en": "When visibility is poor, lights make you visible even by day.",
+   "id": "Saat jarak pandang buruk, lampu membuat Anda terlihat meski siang."
   },
   "sourceIds": [
    "jaf-rotr"
@@ -14961,31 +14791,6 @@
   "page": 37
  },
  {
-  "id": "Q0591",
-  "topic": "general",
-  "answer": false,
-  "text": {
-   "ja": "車を運転するなら、国際免許証がなくても外国の免許証があれば、いつまでも日本で運転できる。",
-   "en": "With a foreign license alone you can drive in Japan indefinitely.",
-   "id": "Dengan SIM asing saja, Anda dapat mengemudi di Jepang selamanya."
-  },
-  "explanation": {
-   "ja": "日本で運転するには、日本の免許への切替えか、条約に基づく国際免許証(入国後1年まで)などが必要です。",
-   "en": "In Japan you need a Japanese license or a convention-compliant international permit (valid up to one year after entry).",
-   "id": "Di Jepang perlu SIM Jepang atau SIM internasional sesuai konvensi (hingga satu tahun setelah masuk)."
-  },
-  "sourceIds": [
-   "s3",
-   "s9"
-  ],
-  "translation": {
-   "en": "machine",
-   "id": "machine"
-  },
-  "difficulty": 3,
-  "legacyId": "q204"
- },
- {
   "id": "Q0592",
   "topic": "general",
   "answer": false,
@@ -15010,30 +14815,6 @@
   "difficulty": 1,
   "legacyId": "q205",
   "page": 50
- },
- {
-  "id": "Q0593",
-  "topic": "general",
-  "answer": false,
-  "text": {
-   "ja": "後ろからクラクションを鳴らされたら、必ず道をあけるまでスピードを上げる。",
-   "en": "If honked at from behind, always speed up until you can clear the way.",
-   "id": "Jika diklakson dari belakang, selalu percepat laju hingga bisa memberi jalan."
-  },
-  "explanation": {
-   "ja": "クラクションは危険を避けるときなどだけ鳴らします。煽られても速度を上げず、安全に対応します。",
-   "en": "Don't speed up because someone honks; keep a safe speed.",
-   "id": "Jangan menambah kecepatan karena diklakson; jaga kecepatan aman."
-  },
-  "sourceIds": [
-   "s8"
-  ],
-  "translation": {
-   "en": "machine",
-   "id": "machine"
-  },
-  "difficulty": 2,
-  "legacyId": "q206"
  },
  {
   "id": "Q0594",
