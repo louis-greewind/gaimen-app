@@ -2,7 +2,7 @@ export const LANGS = [['ja', '日本語'], ['en', 'English'], ['id', 'Indonesia'
 
 export const T = {
   en: {
-    title: 'Gaimen Kirikae Mock Test', sub: 'Foreign licence conversion – written test practice',
+    book: 'JAF Rules of the Road', title: 'Gaimen Kirikae Mock Test', sub: 'Foreign licence conversion – written test practice',
     exam: 'Mock exam', examD: (n, m, p) => `${n} questions · ${m} min · pass ${p}%`,
     practice: 'Practice by topic', practiceD: 'Instant feedback after each answer',
     review: 'Review mistakes', reviewD: (n) => `${n} questions to review`,
@@ -22,7 +22,7 @@ export const T = {
     topics: { signs: 'Signs & markings', signals: 'Signals', 'right-of-way': 'Right of way', speed: 'Speed', parking: 'Parking & stopping', alcohol: 'Alcohol & phones', crossings: 'Crossings', expressway: 'Expressways', pedestrians: 'Pedestrians', accident: 'Accidents', motorcycle: 'Motorcycles', general: 'General' }
   },
   ja: {
-    title: '外免切替 模擬テスト', sub: '外国免許切替 学科試験の練習',
+    book: 'JAF Rules of the Road（英語版）', title: '外免切替 模擬テスト', sub: '外国免許切替 学科試験の練習',
     exam: '模擬試験', examD: (n, m, p) => `${n}問 · ${m}分 · 合格${p}%`,
     practice: '分野別練習', practiceD: '回答ごとにすぐ解説',
     review: '間違いの復習', reviewD: (n) => `復習する問題 ${n}件`,
@@ -42,7 +42,7 @@ export const T = {
     topics: { signs: '標識・標示', signals: '信号', 'right-of-way': '優先関係', speed: '速度', parking: '駐停車', alcohol: '飲酒・携帯電話', crossings: '踏切・横断', expressway: '高速道路', pedestrians: '歩行者', accident: '事故', motorcycle: '二輪車', general: '一般' }
   },
   id: {
-    title: 'Tes Tiruan Gaimen Kirikae', sub: 'Latihan ujian tulis konversi SIM asing',
+    book: 'JAF Rules of the Road (edisi Inggris)', title: 'Tes Tiruan Gaimen Kirikae', sub: 'Latihan ujian tulis konversi SIM asing',
     exam: 'Ujian tiruan', examD: (n, m, p) => `${n} soal · ${m} menit · lulus ${p}%`,
     practice: 'Latihan per topik', practiceD: 'Langsung ada umpan balik',
     review: 'Ulangi kesalahan', reviewD: (n) => `${n} soal untuk diulang`,

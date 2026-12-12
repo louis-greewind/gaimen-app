@@ -1,5 +1,11 @@
 [
  {
+  "id": "jaf-rotr",
+  "title": "JAF Rules of the Road (English edition, Feb 2023)",
+  "url": "https://english.jaf.or.jp/driving-in-japan/rules-of-the-road",
+  "note": "Official English translation of the Japan Traffic Safety Association's 教則. Questions are original wording; page numbers are the printed book pages."
+ },
+ {
   "id": "s1",
   "title": "Tokyo MPD",
   "url": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/foreign_exam.html",

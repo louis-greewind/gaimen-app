@@ -21,6 +21,16 @@ const saveS = () => { store.set('settings', S); document.documentElement.dataset
 const byId = (id) => Q.find((q) => q.id === id);
 const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pick = (obj, lang) => (obj && (obj[lang] || obj.en || obj.ja)) || '';
+// Mock exam: proportional per topic (so every topic appears), remainder filled at random.
+function examPick(n) {
+  n = Math.min(n, Q.length);
+  const by = {}; Q.forEach((q) => (by[q.topic] ??= []).push(q.id));
+  const out = [], rest = [];
+  for (const k in by) { const a = shuffle(by[k]), take = Math.floor((a.length / Q.length) * n); out.push(...a.slice(0, take)); rest.push(...a.slice(take)); }
+  out.push(...shuffle(rest).slice(0, n - out.length));
+  return shuffle(out);
+}
+const pageRef = (q) => (q.page ? `<div class="mut" style="font-size:.8rem">${esc(t().book)} p.${q.page}</div>` : '');
 const topics = () => [...new Set(Q.map((q) => q.topic))];
 const topicName = (k) => t().topics[k] || k;
 
@@ -109,7 +119,7 @@ function question() {
         <button class="o ${cls(true)}" data-ans="1" ${shown ? 'disabled' : ''} aria-label="○ ${esc(p.true_)}">○</button>
         <button class="x ${cls(false)}" data-ans="0" ${shown ? 'disabled' : ''} aria-label="× ${esc(p.false_)}">×</button></div>
       ${shown ? `<div class="${a === q.answer ? 'ok' : 'ng'}"><b>${esc(a === q.answer ? p.true_ : p.false_)}</b> — ${esc(p.answerIs)}: ${q.answer ? '○' : '×'}</div>
-        <div class="expl" lang="${lang}"><b>${esc(p.explanation)}</b><br>${esc(pick(q.explanation, lang))}</div>` : ''}
+        <div class="expl" lang="${lang}"><b>${esc(p.explanation)}</b><br>${esc(pick(q.explanation, lang))}${pageRef(q)}</div>` : ''}
     </div>
     <div class="row sp"><button class="btn" data-act="prev" ${run.i === 0 ? 'disabled' : ''}>← ${esc(p.prev)}</button>
       <button class="btn pri" data-act="${last ? 'finish' : 'next'}">${esc(last ? p.finish : p.next)} →</button></div>`);
@@ -147,7 +157,7 @@ function result(o) {
     <div class="card"><div class="row sp"><h2>${esc(p.mistakes)} (${o.bad.length})</h2>${langSwitch(lang, 'data-rlang')}</div>
       ${o.bad.map((id) => { const q = byId(id), a = o.r.ans[id]; return `<div style="margin:12px 0"><div lang="${lang}">${esc(pick(q.text, lang))}</div>
         <div class="ng">${esc(p.yours)}: ${a === undefined ? esc(p.unanswered) : (a ? '○' : '×')} · ${esc(p.answerIs)}: ${q.answer ? '○' : '×'}</div>
-        <div class="expl" lang="${lang}">${esc(pick(q.explanation, lang))}</div></div>`; }).join('') || `<p class="mut">${esc(p.noItems)}</p>`}</div>
+        <div class="expl" lang="${lang}">${esc(pick(q.explanation, lang))}${pageRef(q)}</div></div>`; }).join('') || `<p class="mut">${esc(p.noItems)}</p>`}</div>
     <div class="row"><button class="btn pri" data-act="${o.r.mode}-again" data-topic="">${esc(p.again)}</button><button class="btn" data-go="home">${esc(p.home)}</button></div>`);
   window._last = o;
 }
@@ -205,7 +215,7 @@ document.addEventListener('click', (e) => {
     return question();
   }
   switch (d.act) {
-    case 'exam': case 'exam-again': return startRun('exam', shuffle(Q.map((q) => q.id)).slice(0, Math.min(S.count, Q.length)));
+    case 'exam': case 'exam-again': return startRun('exam', examPick(S.count));
     case 'practice': case 'practice-again': return startRun('practice', shuffle(Q.filter((q) => !d.topic || q.topic === d.topic).map((q) => q.id)));
     case 'review': case 'review-again': return startRun('review', shuffle(wrong.filter(byId)));
     case 'marks': return startRun('marks', shuffle(marks.filter(byId)));

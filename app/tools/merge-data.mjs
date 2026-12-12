@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Validate and merge ../../research/questions.json into ../data/questions.json (dedupe by id).
+// LEGACY: merged the first research batch (research/questions.json). The current bank is built by tools/build-bank.py; do not re-run this on app/data/questions.json.
 // Usage: node app/tools/merge-data.mjs [path/to/extra-questions.json]
 import fs from 'node:fs';
 import path from 'node:path';

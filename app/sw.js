@@ -1,4 +1,4 @@
-const CACHE = 'gaimen-v2';
+const CACHE = 'gaimen-v3';
 const ASSETS = ['./', 'index.html', 'style.css', 'app.js', 'i18n.js', 'manifest.json',
   'data/questions.json', 'data/exam-guide.json', 'data/sources.json',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
