@@ -40,7 +40,7 @@ const guideSrc = path.join(path.dirname(extraFile), 'exam-guide.json');
 if (fs.existsSync(guideSrc)) {
   try {
     const g = JSON.parse(fs.readFileSync(guideSrc, 'utf8'));
-    const ok = Array.isArray(g.sections) && g.sections.every((s) => s.title && s.items && LANGS.every((l) => Array.isArray(s.items[l])));
+    const ok = Array.isArray(g.sections) && g.sections.every((s) => s.title && (s.body || s.items));
     if (ok) { fs.writeFileSync(path.join(here, '..', 'data', 'exam-guide.json'), JSON.stringify(g, null, 1) + '\n'); console.log('guide copied'); }
     else console.warn('exam-guide.json does not match the app shape; skipped');
   } catch (e) { console.warn('guide skipped:', e.message); }

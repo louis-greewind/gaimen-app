@@ -1,5 +1,279 @@
-{"sections":[
-{"title":{"ja":"試験の概要","en":"Exam overview","id":"Ringkasan ujian"},"items":{"ja":["学科試験（○×式）と技能試験があります。","問題数・合格ラインは変更されることがあります。必ず受験する運転免許センターで最新情報を確認してください。"],"en":["There is a written test (true/false) and a practical driving test.","The number of questions and the pass mark can change. Always confirm the latest details with your licensing centre."],"id":["Ada ujian tulis (benar/salah) dan ujian praktik mengemudi.","Jumlah soal dan nilai lulus dapat berubah. Selalu konfirmasi info terbaru ke pusat SIM Anda."]}},
-{"title":{"ja":"一般的な必要書類","en":"Typical documents","id":"Dokumen umum"},"items":{"ja":["外国の運転免許証と、その日本語翻訳文（JAFなど）","パスポート、在留カード","住民票の写し","写真","免許取得後の滞在期間を証明する書類"],"en":["Your foreign licence and its Japanese translation (e.g. from JAF)","Passport and residence card","Copy of your resident record (jūminhyō)","Photo","Documents proving stay in the issuing country after getting the licence"],"id":["SIM asing dan terjemahan bahasa Jepangnya (mis. dari JAF)","Paspor dan kartu izin tinggal","Salinan kartu keluarga/catatan penduduk (jūminhyō)","Pas foto","Dokumen yang membuktikan tinggal di negara penerbit setelah mendapat SIM"]}},
-{"title":{"ja":"学習のコツ","en":"Study tips","id":"Tips belajar"},"items":{"ja":["日本特有のルール（左側通行、赤信号の右左折禁止など）を重点的に。","間違えた問題は「間違いの復習」で繰り返す。","公式の交通ルール教本も読んでおく。"],"en":["Focus on Japan-specific rules (left-hand traffic, no turn on red, etc.).","Repeat mistakes with 'Review mistakes'.","Also read the official rules-of-the-road handbook."],"id":["Fokus pada aturan khas Jepang (lajur kiri, dilarang belok saat lampu merah, dll.).","Ulangi soal yang salah lewat 'Ulangi kesalahan'.","Baca juga buku panduan aturan lalu lintas resmi."]}}
-]}
+{
+ "meta": {
+  "asOf": "2026-12-12",
+  "note": {
+   "ja": "最新情報は必ず受験する都道府県警の免許センターで確認してください。",
+   "en": "Always confirm current details with the driver's license center of the prefecture where you apply.",
+   "id": "Selalu konfirmasi informasi terbaru di pusat SIM prefektur tempat Anda mendaftar."
+  },
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  }
+ },
+ "sections": [
+  {
+   "id": "overview",
+   "title": {
+    "ja": "概要",
+    "en": "Overview",
+    "id": "Gambaran umum"
+   },
+   "body": {
+    "ja": "外国免許切替(外免切替)は、外国の運転免許を日本の免許に切り替える手続きです。申請後、適性試験(視力等)、知識確認(筆記)、技能確認(実技)を受け、合格すれば同日に免許が交付されます。条約・相互協定のある一部の国・地域は知識・技能確認が免除されます。",
+    "en": "Gaimen kirikae converts a foreign driver's license into a Japanese one. After applying you take an aptitude (vision) test, a knowledge test and a driving skills test; if you pass all, the license is issued the same day. Holders of licenses from certain countries/regions with reciprocal arrangements may be exempt from the knowledge and skills tests.",
+    "id": "Gaimen kirikae adalah proses mengubah SIM asing menjadi SIM Jepang. Setelah mendaftar, Anda mengikuti tes kelayakan (penglihatan), tes pengetahuan, dan tes praktik mengemudi; jika lulus semua, SIM diterbitkan di hari yang sama. Pemegang SIM dari negara/wilayah tertentu yang memiliki perjanjian timbal balik dapat dibebaskan dari tes pengetahuan dan praktik."
+   },
+   "sourceIds": [
+    "s3",
+    "s5"
+   ]
+  },
+  {
+   "id": "eligibility",
+   "title": {
+    "ja": "申請資格",
+    "en": "Eligibility",
+    "id": "Syarat pendaftaran"
+   },
+   "items": [
+    {
+     "ja": "外国の免許が有効で、適法に取得されたものであること。",
+     "en": "The foreign license must be valid and lawfully obtained.",
+     "id": "SIM asing harus masih berlaku dan diperoleh secara sah."
+    },
+    {
+     "ja": "免許取得後、その国に通算3か月以上滞在していたこと。",
+     "en": "You must have stayed at least 3 months in total in the issuing country after obtaining the license.",
+     "id": "Anda harus tinggal total minimal 3 bulan di negara penerbit setelah memperoleh SIM."
+    },
+    {
+     "ja": "住民票があること(2025年10月以降、住所確認が厳格化。住民基本台帳法の適用がない外国籍の人は、外交官等を除き取得できません)。",
+     "en": "You need a resident record (juminhyo) in the prefecture. Since Oct 2025 address checks are stricter; foreign nationals not covered by the Basic Resident Register Act (except diplomats etc.) cannot obtain a license.",
+     "id": "Anda harus memiliki juminhyo (catatan penduduk). Sejak Okt 2025 pengecekan alamat lebih ketat; WNA yang tidak tercakup UU Daftar Penduduk (kecuali diplomat dll.) tidak dapat memperoleh SIM."
+    },
+    {
+     "ja": "最近の交通違反や免許取消し等がある場合は申請できないことがあります。",
+     "en": "Recent traffic violations or license revocations may make you ineligible.",
+     "id": "Pelanggaran lalu lintas terbaru atau pencabutan SIM dapat membuat Anda tidak memenuhi syarat."
+    }
+   ],
+   "sourceIds": [
+    "s3",
+    "s11"
+   ]
+  },
+  {
+   "id": "documents",
+   "title": {
+    "ja": "必要書類(例:岐阜県)",
+    "en": "Documents (example: Gifu)",
+    "id": "Dokumen (contoh: Gifu)"
+   },
+   "items": [
+    {
+     "ja": "有効な外国免許証(過去の免許証も)",
+     "en": "Valid foreign license (and any old licenses)",
+     "id": "SIM asing yang berlaku (dan SIM lama jika ada)"
+    },
+    {
+     "ja": "在留カード、パスポート(過去のものを含む)",
+     "en": "Residence card and passport(s), including past passports",
+     "id": "Kartu residen dan paspor (termasuk paspor lama)"
+    },
+    {
+     "ja": "外国免許の日本語翻訳文(発行機関・大使館・JAF等)",
+     "en": "Japanese translation of the license (issuing authority, embassy/consulate, JAF, etc.)",
+     "id": "Terjemahan SIM ke bahasa Jepang (otoritas penerbit, kedutaan/konsulat, JAF, dll.)"
+    },
+    {
+     "ja": "写真1枚(縦3.0cm×横2.4cm、6か月以内、無帽・無背景)",
+     "en": "One photo (3.0 x 2.4 cm, within 6 months, no hat, plain background)",
+     "id": "Satu pas foto (3,0 x 2,4 cm, dalam 6 bulan, tanpa topi, latar polos)"
+    },
+    {
+     "ja": "住民票(全項目記載、国籍・在留カード等を含む)",
+     "en": "Residence record listing all items, incl. nationality and residence card details",
+     "id": "Juminhyo dengan semua item, termasuk kewarganegaraan dan data kartu residen"
+    },
+    {
+     "ja": "出入国を証明する書類(スタンプがない場合)、国によっては運転経歴証明書など",
+     "en": "Proof of entry/stay if passport stamps are missing; license history certificate for some countries",
+     "id": "Bukti keluar-masuk jika stempel paspor tidak ada; surat riwayat SIM untuk beberapa negara"
+    },
+    {
+     "ja": "日本の免許を持っていたことがあればその免許証",
+     "en": "Any Japanese license you previously held",
+     "id": "SIM Jepang yang pernah dimiliki"
+    }
+   ],
+   "sourceIds": [
+    "s3"
+   ]
+  },
+  {
+   "id": "steps",
+   "title": {
+    "ja": "手続きの流れ",
+    "en": "Steps",
+    "id": "Langkah-langkah"
+   },
+   "items": [
+    {
+     "ja": "1. 事前審査:電話予約のうえ、書類確認と面接(平日)。要件を満たさない場合は切替できません。",
+     "en": "1. Pre-screening: book by phone (weekdays); documents and interview. If ineligible you cannot convert.",
+     "id": "1. Pra-penyaringan: reservasi via telepon (hari kerja); cek dokumen dan wawancara. Jika tidak memenuhi syarat, tidak bisa kirikae."
+    },
+    {
+     "ja": "2. 申請予約:事前審査に合格したら予約し、当日朝(例:8:30)に免許センターの外免窓口へ。",
+     "en": "2. Application: after passing pre-screening, book a date and go to the foreign license counter in the morning (e.g., 8:30).",
+     "id": "2. Pendaftaran: setelah lolos pra-penyaringan, buat jadwal dan datang ke loket SIM asing pagi hari (mis. 08:30)."
+    },
+    {
+     "ja": "3. 適性試験(視力など)→知識確認→技能確認。初回は午前に知識確認、午後に技能確認が一般的。",
+     "en": "3. Aptitude (vision) test, then knowledge test, then skills test. Typically knowledge in the morning, skills in the afternoon for first attempts.",
+     "id": "3. Tes kelayakan (penglihatan), tes pengetahuan, lalu tes praktik. Biasanya pengetahuan pagi, praktik siang untuk percobaan pertama."
+    },
+    {
+     "ja": "4. 合格すれば、同日に免許証が交付されます。",
+     "en": "4. If you pass, the license is issued the same day.",
+     "id": "4. Jika lulus, SIM diterbitkan hari yang sama."
+    }
+   ],
+   "sourceIds": [
+    "s3"
+   ]
+  },
+  {
+   "id": "knowledge",
+   "title": {
+    "ja": "知識確認(筆記)",
+    "en": "Knowledge test",
+    "id": "Tes pengetahuan (tertulis)"
+   },
+   "items": [
+    {
+     "ja": "2025年10月1日から、○×形式50問、正答90%以上(45問以上)で合格。以前の10問(70%)から変更。",
+     "en": "From 1 Oct 2025: 50 true/false questions, pass at 90% or more (45/50). Previously 10 illustrated questions, 70%.",
+     "id": "Sejak 1 Okt 2025: 50 soal benar/salah, lulus dengan 90% ke atas (45/50). Sebelumnya 10 soal bergambar, 70%."
+    },
+    {
+     "ja": "試験時間は30分(静岡県の案内)。",
+     "en": "Time limit: 30 minutes (Shizuoka notice).",
+     "id": "Batas waktu: 30 menit (pengumuman Shizuoka)."
+    },
+    {
+     "ja": "警視庁等で20言語に対応。受験する免許センターで言語を確認すること。",
+     "en": "Offered in 20 languages (Tokyo MPD); confirm your language at your center.",
+     "id": "Tersedia dalam 20 bahasa (Polisi Metropolitan Tokyo); konfirmasi bahasa Anda di pusat SIM."
+    },
+    {
+     "ja": "以前に合格していても、10月1日以降は新形式で受け直す必要があります(岐阜県)。",
+     "en": "Even if you passed earlier, you must take the new-format test from 1 Oct 2025 (Gifu).",
+     "id": "Meski pernah lulus sebelumnya, Anda harus ikut tes format baru sejak 1 Okt 2025 (Gifu)."
+    },
+    {
+     "ja": "出題は標識・交通法規・事故時の運転者の責任など。学習にはJAF「Rules of the Road」や警察庁「交通の方法に関する教則」。",
+     "en": "Topics: signs, traffic laws, driver responsibilities such as accidents. Study JAF's Rules of the Road and NPA's Kyosoku.",
+     "id": "Topik: rambu, aturan lalu lintas, tanggung jawab pengemudi (mis. kecelakaan). Belajar dari Rules of the Road JAF dan Kyosoku NPA."
+    }
+   ],
+   "sourceIds": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s8"
+   ]
+  },
+  {
+   "id": "skills",
+   "title": {
+    "ja": "技能確認(実技)",
+    "en": "Skills test",
+    "id": "Tes praktik"
+   },
+   "items": [
+    {
+     "ja": "免許の種類ごとに複数のコースがあり、当日1つが指定されます。課題数が増え、通常の初回技能試験に近づきました。",
+     "en": "Each license class has several courses and one is assigned on the day. The number of tasks has increased, close to the normal first driving test.",
+     "id": "Tiap golongan SIM memiliki beberapa rute dan satu ditentukan pada hari ujian. Jumlah tugas bertambah, mendekati ujian praktik pertama biasa."
+    },
+    {
+     "ja": "コース図は各県警のサイトで公開されています。左側通行、一時停止、確認動作、安全な速度を徹底しましょう。",
+     "en": "Course maps are published on prefectural police sites. Practice left-hand traffic, full stops, safety checks and safe speed.",
+     "id": "Peta rute dipublikasikan di situs polisi prefektur. Latih lajur kiri, berhenti penuh, pengecekan keselamatan, dan kecepatan aman."
+    },
+    {
+     "ja": "合格率は大きく低下しました(報道)。事前の練習や教習所での練習走行が有効です。",
+     "en": "Pass rates dropped sharply (reports); practice at a driving school beforehand is useful.",
+     "id": "Tingkat kelulusan turun tajam (laporan media); latihan di sekolah mengemudi sebelumnya sangat berguna."
+    }
+   ],
+   "sourceIds": [
+    "s3",
+    "s5"
+   ]
+  },
+  {
+   "id": "fees",
+   "title": {
+    "ja": "手数料(目安)",
+    "en": "Fees (approximate)",
+    "id": "Biaya (perkiraan)"
+   },
+   "items": [
+    {
+     "ja": "免許証交付:2,350円(追加区分1つにつき+200円)(岐阜県)。",
+     "en": "License issuance: 2,350 yen, +200 yen per extra category (Gifu).",
+     "id": "Penerbitan SIM: 2.350 yen, +200 yen per kategori tambahan (Gifu)."
+    },
+    {
+     "ja": "適性試験:公安委員会の定める額(例:普通車3,300円)。知識確認・技能確認の試験手数料は都道府県で異なるため、免許センターで確認してください。",
+     "en": "Aptitude test: set by the Public Safety Commission (e.g., 3,300 yen for ordinary vehicles). Knowledge/skills test fees vary by prefecture; check with the center. Translation fees (e.g., JAF) are additional.",
+     "id": "Tes kelayakan: ditetapkan komisi keselamatan publik (mis. 3.300 yen mobil biasa). Biaya tes pengetahuan/praktik berbeda tiap prefektur; konfirmasi di pusat SIM. Biaya terjemahan (mis. JAF) terpisah."
+    }
+   ],
+   "sourceIds": [
+    "s3"
+   ]
+  },
+  {
+   "id": "tips",
+   "title": {
+    "ja": "合格のコツ",
+    "en": "Tips",
+    "id": "Tips"
+   },
+   "items": [
+    {
+     "ja": "日本の交通ルール(左側通行、一時停止、歩行者優先、駐停車禁止の距離、飲酒運転の禁止)を重点的に学習する。",
+     "en": "Focus on Japan-specific rules: left-hand traffic, full stops, pedestrian priority, parking distances, zero tolerance on drunk driving.",
+     "id": "Fokus pada aturan khas Jepang: lajur kiri, berhenti penuh, prioritas pejalan kaki, jarak larangan parkir, larangan mengemudi mabuk."
+    },
+    {
+     "ja": "○×問題では「必ず」「常に」「~してもよい」など断定的な表現に注意する。",
+     "en": "In true/false questions, be wary of absolute words like 'always', 'never', or 'may ... freely'.",
+     "id": "Pada soal benar/salah, waspadai kata mutlak seperti 'selalu', 'tidak pernah', atau 'boleh bebas'."
+    },
+    {
+     "ja": "90%基準なので、50問中、間違えられるのは5問までです。",
+     "en": "At 90% you may miss at most 5 of 50 questions.",
+     "id": "Dengan 90%, Anda hanya boleh salah maksimal 5 dari 50 soal."
+    },
+    {
+     "ja": "事前審査で書類不備がないよう、早めに翻訳と書類を準備する。",
+     "en": "Prepare translations and documents early to avoid pre-screening failures.",
+     "id": "Siapkan terjemahan dan dokumen lebih awal agar tidak gagal pra-penyaringan."
+    }
+   ],
+   "sourceIds": [
+    "s3",
+    "s5",
+    "s6"
+   ]
+  }
+ ]
+}

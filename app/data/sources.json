@@ -1,3 +1,92 @@
 [
-{"id":"rules","title":"Japan Road Traffic Act / Rules of the Road (JAF)","url":"https://www.npa.go.jp/","note":"General basis for the original sample questions; list to be extended by the research agent."}
+ {
+  "id": "s1",
+  "title": "Tokyo MPD",
+  "url": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/foreign_exam.html",
+  "note": "ja · High (official)"
+ },
+ {
+  "id": "s2",
+  "title": "Kyoto Pref",
+  "url": "https://www.pref.kyoto.jp/fukei/menkyo/documents/kaiseinitsuite.pdf",
+  "note": "ja · High (official)"
+ },
+ {
+  "id": "s3",
+  "title": "Gifu Pref",
+  "url": "https://www.pref.gifu.lg.jp/site/police/453451.html",
+  "note": "ja · High"
+ },
+ {
+  "id": "s4",
+  "title": "Shizuoka flow chart; search snippet",
+  "url": "https://www.pref.shizuoka.jp/police/_res/projects/project_police/_page_/002/000/588/gaimenchart.pdf",
+  "note": "ja · High (snippet)"
+ },
+ {
+  "id": "s5",
+  "title": "News",
+  "url": "https://soranews24.com/2025/12/06/foreign-drivers-license-conversion-test-passes-plummet-from-over-90-to-33-in-japan/",
+  "note": "en · Medium (media)"
+ },
+ {
+  "id": "s6",
+  "title": "JAF \"Rules of the Road\" (EN/ZH/PT/ES etc",
+  "url": "https://english.jaf.or.jp/driving-in-japan/rules-of-the-road",
+  "note": "en · High; availability uncertain"
+ },
+ {
+  "id": "s7",
+  "title": "JAF English summary",
+  "url": "https://english.jaf.or.jp/driving-in-japan/traffic-rules",
+  "note": "en · High"
+ },
+ {
+  "id": "s8",
+  "title": "NPA 交通の方法に関する教則 (official driving manual on which the written exams are based)",
+  "url": "https://www.npa.go.jp/bureau/traffic/20261106kyousoku.pdf",
+  "note": "ja · High (official) but not line-checked"
+ },
+ {
+  "id": "s9",
+  "title": "Road Traffic Act",
+  "url": "https://laws.e-gov.go.jp/law/335AC0000000105",
+  "note": "ja · High (law), URL unverified"
+ },
+ {
+  "id": "s10",
+  "title": "Cabinet Secretariat",
+  "url": "https://www.cas.go.jp/jp/seisaku/symbiotic_society/pdf/Initiatives_egarding_foreign_license_conversion.pdf",
+  "note": "en/ja · High"
+ },
+ {
+  "id": "s11",
+  "title": "Aichi Police",
+  "url": "https://www.pref.aichi.jp/police/menkyo/tetsuzuki/menkyoshiken/images/gaimenhenkou0727.pdf",
+  "note": "ja · High (snippet)"
+ },
+ {
+  "id": "s12",
+  "title": "JAF Mate article on foreign drivers and licensing",
+  "url": "https://jafmate.jp/car/traffic_topics_20251023_1198276.html",
+  "note": "ja · Medium"
+ },
+ {
+  "id": "s13",
+  "title": "Tokyo MPD Q&A for gaimen kirikae; not read (pre-2025 content possibly)",
+  "url": "https://www.keishicho.metro.tokyo.lg.jp/smph/menkyo/menkyo/kokugai/kokugai05.files/gaikiriqa.pdf",
+  "note": "ja · Check date before use"
+ },
+ {
+  "id": "s14",
+  "title": "English guide; fetch timed out; seen in search only",
+  "url": "https://japanlivinglife.com/articles/japan-driving-test-guide-foreigners",
+  "note": "en · Low-Medium"
+ },
+ {
+  "id": "rules",
+  "title": "Japan Road Traffic Act / NPA",
+  "url": "https://www.npa.go.jp/",
+  "note": "General basis for the early sample questions"
+ }
 ]
