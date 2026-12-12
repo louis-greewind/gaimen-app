@@ -1,0 +1,968 @@
+[
+ {
+  "id": "s001",
+  "topic": "general",
+  "answer": true,
+  "text": {
+   "ja": "日本では車は道路の左側を通行する。",
+   "en": "In Japan, vehicles keep to the left side of the road.",
+   "id": "Di Jepang, kendaraan berjalan di sisi kiri jalan."
+  },
+  "explanation": {
+   "ja": "日本は左側通行です。",
+   "en": "Japan drives on the left.",
+   "id": "Jepang menggunakan lajur kiri."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s002",
+  "topic": "speed",
+  "answer": true,
+  "text": {
+   "ja": "標識がない一般道路での普通乗用車の法定最高速度は時速60キロである。",
+   "en": "On an ordinary road with no speed sign, the legal maximum speed for a passenger car is 60 km/h.",
+   "id": "Di jalan biasa tanpa rambu batas kecepatan, kecepatan maksimum mobil penumpang adalah 60 km/jam."
+  },
+  "explanation": {
+   "ja": "標識等がなければ一般道は60km/hです。",
+   "en": "Without signs, the default limit on ordinary roads is 60 km/h.",
+   "id": "Tanpa rambu, batas standar di jalan biasa adalah 60 km/jam."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s003",
+  "topic": "speed",
+  "answer": true,
+  "text": {
+   "ja": "高速道路での普通乗用車の法定最高速度は、原則として時速100キロである。",
+   "en": "On expressways, the legal maximum speed for a passenger car is, in principle, 100 km/h.",
+   "id": "Di jalan tol, kecepatan maksimum mobil penumpang pada prinsipnya adalah 100 km/jam."
+  },
+  "explanation": {
+   "ja": "最低速度は50km/hです。",
+   "en": "The minimum speed is 50 km/h.",
+   "id": "Kecepatan minimum adalah 50 km/jam."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s004",
+  "topic": "speed",
+  "answer": true,
+  "text": {
+   "ja": "原動機付自転車（50cc以下）の法定最高速度は時速30キロである。",
+   "en": "The legal maximum speed for a moped (50cc or less) is 30 km/h.",
+   "id": "Kecepatan maksimum sepeda motor kecil (50cc ke bawah) adalah 30 km/jam."
+  },
+  "explanation": {
+   "ja": "原付は30km/hが上限です。",
+   "en": "Mopeds are limited to 30 km/h.",
+   "id": "Moped dibatasi 30 km/jam."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s005",
+  "topic": "signals",
+  "answer": false,
+  "text": {
+   "ja": "赤信号でも、安全を確認すれば右折してよい。",
+   "en": "At a red light, you may turn right if you check that it is safe.",
+   "id": "Pada lampu merah, Anda boleh belok kanan jika sudah memastikan aman."
+  },
+  "explanation": {
+   "ja": "日本には赤信号での右左折は認められていません。矢印信号がある場合のみ矢印の方向に進めます。",
+   "en": "Turning on red is not allowed in Japan. You may proceed only in the direction of a green arrow.",
+   "id": "Belok saat lampu merah tidak diperbolehkan di Jepang. Hanya boleh maju searah panah hijau."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s006",
+  "topic": "signals",
+  "answer": true,
+  "text": {
+   "ja": "黄色の点滅信号では、他の交通に注意しながら進むことができる。",
+   "en": "At a flashing yellow light, you may proceed while paying attention to other traffic.",
+   "id": "Pada lampu kuning berkedip, Anda boleh maju sambil memperhatikan lalu lintas lain."
+  },
+  "explanation": {
+   "ja": "黄色点滅は注意して進行します。",
+   "en": "Flashing yellow means proceed with caution.",
+   "id": "Kuning berkedip berarti maju dengan hati-hati."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s007",
+  "topic": "signals",
+  "answer": true,
+  "text": {
+   "ja": "赤色の点滅信号では、一時停止して安全を確認してから進む。",
+   "en": "At a flashing red light, you must stop, check safety, and then proceed.",
+   "id": "Pada lampu merah berkedip, Anda harus berhenti, memeriksa keamanan, lalu maju."
+  },
+  "explanation": {
+   "ja": "赤点滅は一時停止の後に進行できます。",
+   "en": "Flashing red means stop first, then go when safe.",
+   "id": "Merah berkedip berarti berhenti dulu, lalu maju jika aman."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s008",
+  "topic": "signals",
+  "answer": true,
+  "text": {
+   "ja": "青の矢印信号が出ているときは、赤信号でも矢印の方向に進むことができるが、歩行者に注意する。",
+   "en": "When a green arrow is lit, you may go in the arrow's direction even if the main light is red, but you must watch for pedestrians.",
+   "id": "Saat panah hijau menyala, Anda boleh maju searah panah meski lampu utama merah, tetapi tetap waspada pejalan kaki."
+  },
+  "explanation": {
+   "ja": "矢印の方向へ進めますが、歩行者が優先です。",
+   "en": "You may go in the arrow's direction, but pedestrians have priority.",
+   "id": "Boleh maju searah panah, namun pejalan kaki diutamakan."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s009",
+  "topic": "signs",
+  "answer": true,
+  "text": {
+   "ja": "赤い逆三角形の「止まれ」の標識がある場所では、停止線の直前で一時停止しなければならない。",
+   "en": "At a red inverted-triangle STOP sign, you must stop just before the stop line.",
+   "id": "Di rambu STOP segitiga terbalik merah, Anda harus berhenti tepat sebelum garis berhenti."
+  },
+  "explanation": {
+   "ja": "一時停止後、安全を確かめてから進みます。",
+   "en": "After stopping, proceed only when safe.",
+   "id": "Setelah berhenti, maju hanya jika aman."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s010",
+  "topic": "signs",
+  "answer": false,
+  "text": {
+   "ja": "黄色の中央線は、追い越しのためにはみ出してもよい。",
+   "en": "You may cross a yellow centre line to overtake.",
+   "id": "Anda boleh melewati garis tengah kuning untuk menyalip."
+  },
+  "explanation": {
+   "ja": "黄色の線ははみ出し禁止を示します。",
+   "en": "A yellow line means you must not cross it.",
+   "id": "Garis kuning berarti dilarang melewatinya."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s011",
+  "topic": "alcohol",
+  "answer": false,
+  "text": {
+   "ja": "少量なら、お酒を飲んでも運転してよい。",
+   "en": "A small amount of alcohol is OK before driving.",
+   "id": "Sedikit alkohol sebelum mengemudi tidak apa-apa."
+  },
+  "explanation": {
+   "ja": "飲酒運転は禁止です。酒を勧めた人や同乗者も処罰されます。",
+   "en": "Drunk driving is prohibited. Those who offer alcohol or ride along can also be punished.",
+   "id": "Mengemudi setelah minum dilarang. Pemberi minuman dan penumpang juga dapat dihukum."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s012",
+  "topic": "alcohol",
+  "answer": true,
+  "text": {
+   "ja": "運転中に携帯電話を手に持って通話したり、画面を注視したりしてはならない。",
+   "en": "While driving, you must not hold a mobile phone to talk or stare at its screen.",
+   "id": "Saat mengemudi, dilarang memegang ponsel untuk bicara atau menatap layarnya."
+  },
+  "explanation": {
+   "ja": "ながら運転は禁止で、罰則が重くなっています。",
+   "en": "Using a phone while driving is banned, with heavy penalties.",
+   "id": "Menggunakan ponsel saat mengemudi dilarang dengan hukuman berat."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s013",
+  "topic": "general",
+  "answer": true,
+  "text": {
+   "ja": "後部座席を含め、すべての座席でシートベルトを着用しなければならない。",
+   "en": "Seat belts must be worn in all seats, including the rear seats.",
+   "id": "Sabuk pengaman harus dipakai di semua kursi, termasuk kursi belakang."
+  },
+  "explanation": {
+   "ja": "一般道でも後部座席の着用義務があります。",
+   "en": "Rear passengers must also wear belts on ordinary roads.",
+   "id": "Penumpang belakang juga wajib memakai sabuk di jalan biasa."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s014",
+  "topic": "general",
+  "answer": true,
+  "text": {
+   "ja": "6歳未満の幼児を乗せるときは、チャイルドシートを使用しなければならない。",
+   "en": "A child under 6 must be seated in a child seat.",
+   "id": "Anak di bawah 6 tahun harus duduk di kursi anak."
+  },
+  "explanation": {
+   "ja": "やむを得ない事情がある場合を除き義務です。",
+   "en": "This is mandatory except in unavoidable cases.",
+   "id": "Wajib kecuali ada keadaan yang tidak dapat dihindari."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s015",
+  "topic": "crossings",
+  "answer": true,
+  "text": {
+   "ja": "踏切の手前では、遮断機が上がっていても一時停止して安全を確認しなければならない。",
+   "en": "Before a railway crossing, you must stop and check safety, even if there is no barrier lowered.",
+   "id": "Sebelum perlintasan kereta api, Anda harus berhenti dan memeriksa keamanan, meski palang tidak turun."
+  },
+  "explanation": {
+   "ja": "踏切の直前で一時停止し、左右の安全を確認します。",
+   "en": "Stop just before the crossing and check both directions.",
+   "id": "Berhenti sebelum perlintasan dan periksa kedua arah."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s016",
+  "topic": "parking",
+  "answer": true,
+  "text": {
+   "ja": "交差点とその端から5メートル以内の場所は、駐車も停車も禁止されている。",
+   "en": "Parking and stopping are prohibited within 5 m of an intersection.",
+   "id": "Parkir dan berhenti dilarang dalam jarak 5 m dari persimpangan."
+  },
+  "explanation": {
+   "ja": "交差点やその側端から5m以内は駐停車禁止です。",
+   "en": "No stopping within 5 m of an intersection corner.",
+   "id": "Dilarang berhenti dalam 5 m dari sudut persimpangan."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s017",
+  "topic": "parking",
+  "answer": true,
+  "text": {
+   "ja": "踏切とその端から前後10メートル以内は、駐停車禁止である。",
+   "en": "Parking and stopping are prohibited within 10 m of a railway crossing.",
+   "id": "Parkir dan berhenti dilarang dalam jarak 10 m dari perlintasan kereta api."
+  },
+  "explanation": {
+   "ja": "踏切の前後10m以内は駐停車禁止です。",
+   "en": "No stopping within 10 m before and after a crossing.",
+   "id": "Dilarang berhenti dalam 10 m sebelum dan sesudah perlintasan."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s018",
+  "topic": "parking",
+  "answer": true,
+  "text": {
+   "ja": "消火栓から5メートル以内は駐車禁止である。",
+   "en": "Parking is prohibited within 5 m of a fire hydrant.",
+   "id": "Parkir dilarang dalam jarak 5 m dari hidran."
+  },
+  "explanation": {
+   "ja": "消防用施設の近くは駐車禁止です。",
+   "en": "Spaces near fire-fighting facilities must stay clear.",
+   "id": "Area dekat fasilitas pemadam kebakaran harus bebas."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s019",
+  "topic": "pedestrians",
+  "answer": true,
+  "text": {
+   "ja": "横断歩道を渡っている、または渡ろうとしている歩行者がいるときは、一時停止して歩行者を優先させる。",
+   "en": "When a pedestrian is crossing or about to cross a crosswalk, you must stop and let them go first.",
+   "id": "Saat pejalan kaki sedang atau akan menyeberang di zebra cross, Anda harus berhenti dan mendahulukannya."
+  },
+  "explanation": {
+   "ja": "歩行者妨害は違反です。",
+   "en": "Failing to yield to pedestrians is a violation.",
+   "id": "Tidak mendahulukan pejalan kaki adalah pelanggaran."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s020",
+  "topic": "pedestrians",
+  "answer": true,
+  "text": {
+   "ja": "白い杖を持った人や盲導犬を連れた人が通行しているときは、一時停止か徐行をして安全に通れるようにする。",
+   "en": "When a person with a white cane or guide dog is passing, you must stop or slow down so they can pass safely.",
+   "id": "Saat orang dengan tongkat putih atau anjing penuntun lewat, Anda harus berhenti atau melambat agar mereka aman."
+  },
+  "explanation": {
+   "ja": "目の不自由な人の通行を妨げてはいけません。",
+   "en": "Do not obstruct visually impaired pedestrians.",
+   "id": "Jangan menghalangi tunanetra yang lewat."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s021",
+  "topic": "right-of-way",
+  "answer": true,
+  "text": {
+   "ja": "交通整理が行われていない同じ幅の交差点では、左方から来る車が優先する。",
+   "en": "At an unsignalled intersection of equal-width roads, vehicles coming from your left have priority.",
+   "id": "Di persimpangan tanpa lampu dengan lebar jalan sama, kendaraan dari sebelah kiri Anda didahulukan."
+  },
+  "explanation": {
+   "ja": "左方優先のルールです。",
+   "en": "The 'priority from the left' rule applies.",
+   "id": "Berlaku aturan prioritas dari kiri."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s022",
+  "topic": "right-of-way",
+  "answer": true,
+  "text": {
+   "ja": "交差点で右折するときは、対向する直進車や左折車を優先させる。",
+   "en": "When turning right at an intersection, you must give way to oncoming vehicles going straight or turning left.",
+   "id": "Saat belok kanan di persimpangan, Anda harus mendahulukan kendaraan lurus atau belok kiri dari arah berlawanan."
+  },
+  "explanation": {
+   "ja": "右折車は直進車・左折車に道を譲ります。",
+   "en": "Right-turning vehicles yield to straight and left-turning ones.",
+   "id": "Kendaraan belok kanan mengalah pada yang lurus dan belok kiri."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s023",
+  "topic": "right-of-way",
+  "answer": true,
+  "text": {
+   "ja": "優先道路を通行している車がある場合、そうでない道路から交差点に入る車はその進行を妨げてはならない。",
+   "en": "A vehicle entering from a non-priority road must not obstruct vehicles on the priority road.",
+   "id": "Kendaraan dari jalan non-prioritas tidak boleh menghalangi kendaraan di jalan prioritas."
+  },
+  "explanation": {
+   "ja": "優先道路の車が優先です。",
+   "en": "Priority-road traffic goes first.",
+   "id": "Lalu lintas di jalan prioritas didahulukan."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s024",
+  "topic": "right-of-way",
+  "answer": true,
+  "text": {
+   "ja": "緊急自動車が接近してきたときは、道路の左側に寄って進路を譲る。",
+   "en": "When an emergency vehicle approaches, you must move to the left and give way.",
+   "id": "Saat kendaraan darurat mendekat, Anda harus menepi ke kiri dan memberi jalan."
+  },
+  "explanation": {
+   "ja": "交差点付近では交差点を避けて左に寄ります。",
+   "en": "Near an intersection, clear the intersection and keep left.",
+   "id": "Dekat persimpangan, hindari persimpangan dan menepi ke kiri."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s025",
+  "topic": "general",
+  "answer": false,
+  "text": {
+   "ja": "追い越しは、原則として前の車の左側から行う。",
+   "en": "Overtaking should, in principle, be done on the left side of the vehicle ahead.",
+   "id": "Menyalip pada prinsipnya dilakukan dari sisi kiri kendaraan di depan."
+  },
+  "explanation": {
+   "ja": "追い越しは原則として右側から行います。",
+   "en": "Overtaking is, in principle, done on the right.",
+   "id": "Menyalip pada prinsipnya dari sisi kanan."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s026",
+  "topic": "general",
+  "answer": true,
+  "text": {
+   "ja": "上り坂の頂上付近や急な下り坂では、追い越しが禁止されている。",
+   "en": "Overtaking is prohibited near the top of a hill and on steep downhill slopes.",
+   "id": "Menyalip dilarang di dekat puncak tanjakan dan di turunan curam."
+  },
+  "explanation": {
+   "ja": "見通しの悪い場所は追い越し禁止です。",
+   "en": "Overtaking is banned where visibility is poor.",
+   "id": "Menyalip dilarang di tempat dengan jarak pandang buruk."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s027",
+  "topic": "general",
+  "answer": true,
+  "text": {
+   "ja": "夜間は、前照灯をつけて走行しなければならない。",
+   "en": "At night, you must drive with your headlights on.",
+   "id": "Pada malam hari, Anda harus mengemudi dengan lampu depan menyala."
+  },
+  "explanation": {
+   "ja": "夜間やトンネル内などでは点灯が必要です。",
+   "en": "Lights are required at night and in tunnels.",
+   "id": "Lampu wajib menyala di malam hari dan terowongan."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s028",
+  "topic": "general",
+  "answer": true,
+  "text": {
+   "ja": "前の車との間には、速度に応じた安全な車間距離を保たなければならない。",
+   "en": "You must keep a safe following distance suited to your speed.",
+   "id": "Anda harus menjaga jarak aman dengan kendaraan di depan sesuai kecepatan."
+  },
+  "explanation": {
+   "ja": "車間距離不保持は違反です。",
+   "en": "Tailgating is a violation.",
+   "id": "Terlalu dekat dengan kendaraan di depan adalah pelanggaran."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s029",
+  "topic": "general",
+  "answer": true,
+  "text": {
+   "ja": "運転するときは、免許証を携帯しなければならない。",
+   "en": "You must carry your driver's licence when driving.",
+   "id": "Anda harus membawa SIM saat mengemudi."
+  },
+  "explanation": {
+   "ja": "免許証不携帯は違反です。",
+   "en": "Not carrying it is an offence.",
+   "id": "Tidak membawa SIM adalah pelanggaran."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s030",
+  "topic": "expressway",
+  "answer": false,
+  "text": {
+   "ja": "高速道路では、疲れたときに路肩で休憩してよい。",
+   "en": "On an expressway, you may rest on the shoulder when tired.",
+   "id": "Di jalan tol, Anda boleh beristirahat di bahu jalan saat lelah."
+  },
+  "explanation": {
+   "ja": "路肩での駐停車は禁止です。サービスエリアなどで休みます。",
+   "en": "Stopping on the shoulder is prohibited. Use a service area.",
+   "id": "Berhenti di bahu jalan dilarang. Gunakan area istirahat."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s031",
+  "topic": "expressway",
+  "answer": true,
+  "text": {
+   "ja": "高速道路には、最低速度が定められている。",
+   "en": "A minimum speed is set on expressways.",
+   "id": "Kecepatan minimum ditetapkan di jalan tol."
+  },
+  "explanation": {
+   "ja": "一般に50km/hです。",
+   "en": "It is generally 50 km/h.",
+   "id": "Umumnya 50 km/jam."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s032",
+  "topic": "motorcycle",
+  "answer": true,
+  "text": {
+   "ja": "二輪車に乗るときは、乗車用ヘルメットをかぶらなければならない。",
+   "en": "Motorcycle riders must wear a helmet.",
+   "id": "Pengendara sepeda motor wajib memakai helm."
+  },
+  "explanation": {
+   "ja": "同乗者にも着用義務があります。",
+   "en": "Passengers must also wear helmets.",
+   "id": "Penumpang juga wajib memakai helm."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s033",
+  "topic": "motorcycle",
+  "answer": true,
+  "text": {
+   "ja": "原動機付自転車は、交差点で右折する場合、二段階右折をしなければならない。",
+   "en": "A moped must make a two-stage right turn at intersections.",
+   "id": "Moped harus melakukan belok kanan dua tahap di persimpangan."
+  },
+  "explanation": {
+   "ja": "原付（30km/h以下）は二段階右折です。",
+   "en": "Mopeds use the two-stage turn.",
+   "id": "Moped menggunakan belok kanan dua tahap."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 2
+ },
+ {
+  "id": "s034",
+  "topic": "accident",
+  "answer": true,
+  "text": {
+   "ja": "交通事故を起こしたときは、まず車を止めて負傷者を救護し、警察に報告しなければならない。",
+   "en": "After a traffic accident, you must stop, help the injured, and report to the police.",
+   "id": "Setelah kecelakaan, Anda harus berhenti, menolong korban, dan melapor ke polisi."
+  },
+  "explanation": {
+   "ja": "救護義務・報告義務があります。",
+   "en": "There are duties to give aid and to report.",
+   "id": "Ada kewajiban menolong dan melapor."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s035",
+  "topic": "speed",
+  "answer": false,
+  "text": {
+   "ja": "高速道路では、時速120キロで走行してもよい。",
+   "en": "On an expressway, you may drive at 120 km/h.",
+   "id": "Di jalan tol, Anda boleh mengemudi 120 km/jam."
+  },
+  "explanation": {
+   "ja": "一般的な上限は100km/hです（区間により異なる）。",
+   "en": "The general limit is 100 km/h (varies by section).",
+   "id": "Batas umum adalah 100 km/jam (tergantung ruas)."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s036",
+  "topic": "crossings",
+  "answer": false,
+  "text": {
+   "ja": "踏切の遮断機が上がっていれば、一時停止せずに通過してよい。",
+   "en": "If the crossing barrier is up, you may cross without stopping.",
+   "id": "Jika palang perlintasan terangkat, Anda boleh lewat tanpa berhenti."
+  },
+  "explanation": {
+   "ja": "遮断機が上がっていても一時停止が必要です。",
+   "en": "You must stop even when the barrier is up.",
+   "id": "Anda tetap harus berhenti meski palang terangkat."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s037",
+  "topic": "pedestrians",
+  "answer": false,
+  "text": {
+   "ja": "横断歩道の手前で歩行者がいても、車が優先なので止まらなくてよい。",
+   "en": "Cars have priority over pedestrians at a crosswalk, so you need not stop.",
+   "id": "Mobil lebih diutamakan daripada pejalan kaki di zebra cross, jadi tidak perlu berhenti."
+  },
+  "explanation": {
+   "ja": "歩行者が優先です。",
+   "en": "Pedestrians have priority.",
+   "id": "Pejalan kaki diutamakan."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s038",
+  "topic": "parking",
+  "answer": false,
+  "text": {
+   "ja": "横断歩道の上でも、短時間なら駐車してよい。",
+   "en": "You may park on a crosswalk if it is only for a short time.",
+   "id": "Anda boleh parkir di zebra cross jika hanya sebentar."
+  },
+  "explanation": {
+   "ja": "横断歩道とその前後5m以内は駐停車禁止です。",
+   "en": "Stopping on or within 5 m of a crosswalk is prohibited.",
+   "id": "Berhenti di atas atau dalam 5 m dari zebra cross dilarang."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s039",
+  "topic": "alcohol",
+  "answer": false,
+  "text": {
+   "ja": "お酒を飲んだ人に車を貸しても、運転しなければ問題ない。",
+   "en": "Lending your car to someone who has been drinking is fine if you don't drive yourself.",
+   "id": "Meminjamkan mobil kepada orang yang habis minum tidak masalah selama Anda sendiri tidak mengemudi."
+  },
+  "explanation": {
+   "ja": "車両提供者も処罰されます。",
+   "en": "The person who lends the vehicle is also punished.",
+   "id": "Pemberi pinjaman kendaraan juga dihukum."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s040",
+  "topic": "general",
+  "answer": false,
+  "text": {
+   "ja": "日本では右側通行である。",
+   "en": "In Japan, traffic keeps to the right.",
+   "id": "Di Jepang, lalu lintas berjalan di sisi kanan."
+  },
+  "explanation": {
+   "ja": "日本は左側通行です。",
+   "en": "Japan drives on the left.",
+   "id": "Jepang berjalan di sisi kiri."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s041",
+  "topic": "signals",
+  "answer": false,
+  "text": {
+   "ja": "黄色の信号は、停止位置に近くても必ず交差点に進入しなければならない。",
+   "en": "At a yellow light you must always enter the intersection, even if you can stop safely.",
+   "id": "Pada lampu kuning Anda harus selalu masuk persimpangan, meski bisa berhenti dengan aman."
+  },
+  "explanation": {
+   "ja": "黄色は原則として停止です。安全に止まれない場合のみ進めます。",
+   "en": "Yellow means stop in principle; proceed only if you cannot stop safely.",
+   "id": "Kuning berarti berhenti; maju hanya jika tidak bisa berhenti dengan aman."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ },
+ {
+  "id": "s042",
+  "topic": "right-of-way",
+  "answer": false,
+  "text": {
+   "ja": "交差点で右折車が先に進めるので、対向の直進車は止まらなければならない。",
+   "en": "At an intersection, a right-turning car goes first, so oncoming straight traffic must stop.",
+   "id": "Di persimpangan, mobil belok kanan jalan duluan sehingga kendaraan lurus berlawanan harus berhenti."
+  },
+  "explanation": {
+   "ja": "右折車が直進車に譲ります。",
+   "en": "The right-turning car yields.",
+   "id": "Kendaraan belok kanan yang mengalah."
+  },
+  "sourceIds": [
+   "rules"
+  ],
+  "translation": {
+   "en": "machine",
+   "id": "machine"
+  },
+  "difficulty": 1
+ }
+]
