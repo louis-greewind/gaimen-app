@@ -30,7 +30,11 @@ function examPick(n) {
   out.push(...shuffle(rest).slice(0, n - out.length));
   return shuffle(out);
 }
-const pageRef = (q) => (q.page ? `<div class="mut" style="font-size:.8rem">${esc(t().book)} p.${q.page}</div>` : '');
+const pageRef = (q) => {
+  const r = q.ref;
+  if (!r) return q.page ? `<div class="mut" style="font-size:.8rem">${esc(t().book)} p.${q.page}</div>` : '';
+  return `<blockquote class="bq"><span lang="en">“${esc(r.quote)}”</span><cite>${esc(t().book)} · ${esc(r.section)} · p.${r.page}</cite></blockquote>`;
+};
 const topics = () => [...new Set(Q.map((q) => q.topic))];
 const topicName = (k) => t().topics[k] || k;
 

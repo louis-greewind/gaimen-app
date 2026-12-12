@@ -32,3 +32,6 @@ table{width:100%;border-collapse:collapse}td,th{padding:6px 4px;border-bottom:1p
 .timer{font-variant-numeric:tabular-nums;font-weight:700}.timer.low{color:var(--ng)}
 a{color:var(--pri)}
 label{display:block;margin:10px 0 4px}select,input[type=number]{padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--card);width:100%}
+
+.bq{margin:.6rem 0 0;padding:.4rem .7rem;border-left:3px solid var(--accent,#888);font-size:.85rem;font-style:italic}
+.bq cite{display:block;margin-top:.25rem;font-style:normal;font-size:.75rem;opacity:.7}
