@@ -1,4 +1,4 @@
-const CACHE = 'gaimen-v5';
+const CACHE = 'gaimen-v7';
 const ASSETS = ['./', 'index.html', 'style.css', 'app.js', 'i18n.js', 'manifest.json',
   'data/questions.json', 'data/exam-guide.json', 'data/sources.json',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
@@ -12,7 +12,7 @@ self.addEventListener('activate', (e) => {
 // Stale-while-revalidate: instant offline, refreshed in the background.
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin || req.url.includes('/audio/')) return; // audio: browser handles range requests itself
   e.respondWith(caches.open(CACHE).then(async (c) => {
     const hit = await c.match(req, { ignoreSearch: true });
     const net = fetch(req).then((r) => { if (r.ok) c.put(req, r.clone()); return r; }).catch(() => hit);

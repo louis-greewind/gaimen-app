@@ -54,7 +54,10 @@ function header(title, back = true) {
   return `<div class="row sp">${back ? `<button class="btn" data-go="home" aria-label="${esc(t().home)}">←</button>` : '<span></span>'}
     <h1>${esc(title)}</h1><span></span></div>`;
 }
-const render = (html) => { $('#app').innerHTML = html; window.scrollTo(0, 0); };
+let player = null;
+const stopAudio = () => { if (player) { player.pause(); player = null; document.querySelectorAll('[data-play].playing').forEach((b) => b.classList.remove('playing')); } };
+const playBtn = (q, k) => (S.lang === 'en' ? `<button class="btn spk" data-play="${q.id}_${k}" aria-label="Listen">🔊</button>` : '');
+const render = (html) => { stopAudio(); $('#app').innerHTML = html; window.scrollTo(0, 0); };
 
 /* ---------- screens ---------- */
 function home() {
@@ -110,23 +113,25 @@ function question() {
   };
   const last = run.i === run.list.length - 1;
   render(`
-    <div class="row sp"><button class="btn" data-act="quit">${esc(p.quit)}</button>
-      <span>${esc(p.question)} ${run.i + 1} ${esc(p.of)} ${run.list.length}</span>
-      ${run.deadline ? `<span class="timer" id="timer">${fmt(Math.max(0, run.deadline - Date.now()))}</span>` : '<span></span>'}</div>
-    <div class="bar" style="margin:10px 0"><i style="width:${(run.i / run.list.length) * 100}%"></i></div>
-    <div class="card">
+    <div class="qtop">
+      <div class="row sp"><button class="btn" data-act="quit">${esc(p.quit)}</button>
+        <span>${esc(p.question)} ${run.i + 1} ${esc(p.of)} ${run.list.length}</span>
+        ${run.deadline ? `<span class="timer" id="timer">${fmt(Math.max(0, run.deadline - Date.now()))}</span>` : '<span></span>'}</div>
+      <div class="bar" style="margin:8px 0"><i style="width:${(run.i / run.list.length) * 100}%"></i></div>
       <div class="row sp">${langSwitch(lang, 'data-qlang')}
         <button class="btn" data-act="mark" aria-pressed="${marks.includes(q.id)}">${marks.includes(q.id) ? '★' : '☆'} <span class="mut">${esc(marks.includes(q.id) ? p.bookmarked : p.bookmark)}</span></button></div>
-      <div class="qtext" lang="${lang}">${esc(pick(q.text, lang))}</div>
-      ${q.translation && q.translation[lang] === 'machine' ? `<span class="badge">${esc(p.machine)}</span>` : ''}
       <div class="ox">
         <button class="o ${cls(true)}" data-ans="1" ${shown ? 'disabled' : ''} aria-label="○ ${esc(p.true_)}">○</button>
         <button class="x ${cls(false)}" data-ans="0" ${shown ? 'disabled' : ''} aria-label="× ${esc(p.false_)}">×</button></div>
-      ${shown ? `<div class="${a === q.answer ? 'ok' : 'ng'}"><b>${esc(a === q.answer ? p.true_ : p.false_)}</b> — ${esc(p.answerIs)}: ${q.answer ? '○' : '×'}</div>
-        <div class="expl" lang="${lang}"><b>${esc(p.explanation)}</b><br>${esc(pick(q.explanation, lang))}${pageRef(q)}</div>` : ''}
+      <div class="nav"><button class="btn" data-act="prev" ${run.i === 0 ? 'disabled' : ''}>← ${esc(p.prev)}</button>
+        <button class="btn pri" data-act="${last ? 'finish' : 'next'}">${esc(last ? p.finish : p.next)} →</button></div>
     </div>
-    <div class="row sp"><button class="btn" data-act="prev" ${run.i === 0 ? 'disabled' : ''}>← ${esc(p.prev)}</button>
-      <button class="btn pri" data-act="${last ? 'finish' : 'next'}">${esc(last ? p.finish : p.next)} →</button></div>`);
+    <div class="card">
+      <div class="qline"><div class="qtext" lang="${lang}">${esc(pick(q.text, lang))}</div>${playBtn(q, 'q')}</div>
+      ${q.translation && q.translation[lang] === 'machine' ? `<span class="badge">${esc(p.machine)}</span>` : ''}
+      ${shown ? `<div class="${a === q.answer ? 'ok' : 'ng'}"><b>${esc(a === q.answer ? p.true_ : p.false_)}</b> — ${esc(p.answerIs)}: ${q.answer ? '○' : '×'}</div>
+        <div class="expl" lang="${lang}"><b>${esc(p.explanation)}</b> ${playBtn(q, 'e')}<br>${esc(pick(q.explanation, lang))}${pageRef(q)}</div>` : ''}
+    </div>`);
 }
 
 function finish() {
@@ -205,6 +210,11 @@ function about() {
 document.addEventListener('click', (e) => {
   const b = e.target.closest('button'); if (!b || b.disabled) return;
   const d = b.dataset;
+  if (d.play) {
+    const was = b.classList.contains('playing'); stopAudio(); if (was) return;
+    player = new Audio(`audio/en/${d.play}.mp3`); b.classList.add('playing');
+    player.onended = player.onerror = () => b.classList.remove('playing'); player.play().catch(() => b.classList.remove('playing')); return;
+  }
   if (d.ui) { S.ui = d.ui; saveS(); return home(); }
   if (d.qlang) { S.lang = d.qlang; saveS(); return question(); }
   if (d.rlang) { S.lang = d.rlang; saveS(); return result(window._last); }

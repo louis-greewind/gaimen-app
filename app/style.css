@@ -17,8 +17,10 @@ button,select,input{font:inherit;color:inherit}
 .lang button{border:0;background:transparent;padding:8px 14px;min-height:40px;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--pri);color:var(--pri-fg);font-weight:700}
 .qtext{font-size:1.2rem;line-height:1.55;margin:.6em 0}
-.ox{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
-.ox button{font-size:3rem;line-height:1;padding:22px 0;border-radius:16px;border:2px solid var(--bd);background:var(--card);cursor:pointer}
+.qtop{position:sticky;top:0;z-index:5;background:var(--bg);padding:6px 0 8px}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ox{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}
+.ox button{font-size:3rem;line-height:1;padding:12px 0;border-radius:16px;border:2px solid var(--bd);background:var(--card);cursor:pointer}
 .ox .o{color:var(--ok)}.ox .x{color:var(--ng)}
 .ox button.sel{border-color:var(--pri);box-shadow:0 0 0 3px var(--pri) inset}
 .ox button.right{background:var(--ok);color:#fff;border-color:var(--ok)}.ox button.wrong{background:var(--ng);color:#fff;border-color:var(--ng)}
@@ -35,3 +37,5 @@ label{display:block;margin:10px 0 4px}select,input[type=number]{padding:10px;bor
 
 .bq{margin:.6rem 0 0;padding:.4rem .7rem;border-left:3px solid var(--accent,#888);font-size:.85rem;font-style:italic}
 .bq cite{display:block;margin-top:.25rem;font-style:normal;font-size:.75rem;opacity:.7}
+.qline{display:flex;gap:8px;align-items:flex-start}.qline .qtext{flex:1}
+.spk{min-height:40px;padding:6px 12px}.spk.playing{background:var(--pri);color:var(--pri-fg)}
